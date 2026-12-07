@@ -2,7 +2,7 @@
 
 用于抓取百度贴吧帖子全部楼层与楼中楼的浏览器用户脚本。在贴吧帖子页点击「导出」按钮，即可通过客户端 Protobuf 接口抓取主题帖、全部楼层与楼中楼，导出为完整 JSON 或适合 AI / 大模型分析的低 Token Lite 文本。
 
-[![GitHub release (latest by date)](https://img.shields.io/github/v/release/Noctyn/tieba-archiver.user.js?style=flat-square)](https://github.com/Noctyn/tieba-archiver.user.js/releases) [![GitHub Repo stars](https://img.shields.io/github/stars/Noctyn/tieba-archiver.user.js?style=flat-square)](https://github.com/Noctyn/tieba-archiver.user.js) [![GitHub repo size](https://img.shields.io/github/repo-size/Noctyn/tieba-archiver.user.js?style=flat-square)](https://github.com/Noctyn/tieba-archiver.user.js) [![GitHub last commit](https://img.shields.io/github/last-commit/Noctyn/tieba-archiver.user.js?style=flat-square)](https://github.com/Noctyn/tieba-archiver.user.js) [![GitHub license](https://img.shields.io/github/license/Noctyn/tieba-archiver.user.js?style=flat-square)](https://github.com/Noctyn/tieba-archiver.user.js/blob/main/LICENSE) [![GitHub top language](https://img.shields.io/github/languages/top/Noctyn/tieba-archiver.user.js?style=flat-square)](https://github.com/Noctyn/tieba-archiver.user.js)
+[![GitHub release (latest by date)](https://img.shields.io/github/v/release/Noctyn/tieba-archiver-userscript?style=flat-square)](https://github.com/Noctyn/tieba-archiver-userscript/releases) [![GitHub Repo stars](https://img.shields.io/github/stars/Noctyn/tieba-archiver-userscript?style=flat-square)](https://github.com/Noctyn/tieba-archiver-userscript) [![GitHub repo size](https://img.shields.io/github/repo-size/Noctyn/tieba-archiver-userscript?style=flat-square)](https://github.com/Noctyn/tieba-archiver-userscript) [![GitHub last commit](https://img.shields.io/github/last-commit/Noctyn/tieba-archiver-userscript?style=flat-square)](https://github.com/Noctyn/tieba-archiver-userscript) [![GitHub license](https://img.shields.io/github/license/Noctyn/tieba-archiver-userscript?style=flat-square)](https://github.com/Noctyn/tieba-archiver-userscript/blob/main/LICENSE) [![GitHub top language](https://img.shields.io/github/languages/top/Noctyn/tieba-archiver-userscript?style=flat-square)](https://github.com/Noctyn/tieba-archiver-userscript)
 
 ---
 
@@ -22,9 +22,9 @@
 
 随后通过以下任一方式安装：
 
-- **GitHub Raw 一键安装直链**：[点击安装 `tieba-archiver.user.js`](https://raw.githubusercontent.com/Noctyn/tieba-archiver.user.js/main/tieba-archiver.user.js)
+- **GitHub Raw 一键安装直链**：[点击安装 `tieba-archiver.user.js`](https://raw.githubusercontent.com/Noctyn/tieba-archiver-userscript/main/tieba-archiver.user.js)
   - 脚本已配置 `@updateURL` 与 `@downloadURL`，安装后支持在脚本管理器中自动检查更新。
-- **GitHub Releases 下载**：前往 [Releases 页面](https://github.com/Noctyn/tieba-archiver.user.js/releases) 下载对应版本的脚本文件并导入脚本管理器。
+- **GitHub Releases 下载**：前往 [Releases 页面](https://github.com/Noctyn/tieba-archiver-userscript/releases) 下载对应版本的脚本文件并导入脚本管理器。
 
 ---
 
