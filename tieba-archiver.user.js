@@ -4,6 +4,11 @@
 // @version      1.6.0
 // @description  在贴吧帖子页抓取主题帖、全部楼层与楼中楼，导出为完整 JSON 或用于 AI 分析的 Lite 文本
 // @author       tieba-ex
+// @license      MIT
+// @homepageURL  https://github.com/Noctyn/tieba-archiver.user.js
+// @supportURL   https://github.com/Noctyn/tieba-archiver.user.js/issues
+// @downloadURL  https://raw.githubusercontent.com/Noctyn/tieba-archiver.user.js/main/tieba-archiver.user.js
+// @updateURL    https://raw.githubusercontent.com/Noctyn/tieba-archiver.user.js/main/tieba-archiver.user.js
 // @match        https://tieba.baidu.com/p/*
 // @match        http://tieba.baidu.com/p/*
 // @grant        GM_xmlhttpRequest
