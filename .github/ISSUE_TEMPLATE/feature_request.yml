@@ -1,0 +1,24 @@
+name: 功能建议
+description: 提出新功能想法或对现有导出格式、交互体验的改进建议
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: 需求描述
+      description: 清晰描述希望新增或改进的功能。
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: 使用场景
+      description: 说明该功能解决什么实际问题或在哪类场景下有帮助。
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 补充说明（可选）
+      description: 可附上期望的导出字段示例、参考实现或其他相关信息。
